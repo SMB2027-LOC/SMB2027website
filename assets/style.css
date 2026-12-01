@@ -562,6 +562,14 @@ tbody th { font-weight: 500; }
 .people li { margin: 0; padding: 0.8rem 0; border-bottom: 1px solid var(--line); }
 .people strong { color: var(--navy); }
 .people span { color: var(--muted); }
+.people-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  column-gap: 2rem;
+  max-width: 62rem;
+  border-top: 0;
+}
+.people + .people-grid { margin-top: -1.5rem; }
 
 /* ---------- Footer ---------- */
 
