@@ -13,7 +13,7 @@ var SMB_SETTINGS = {
   contactEmail: "parisa.plant@sdsu.edu",
 
   // Set to false at launch to remove the grey "Preview site" strip.
-  preview: true
+  preview: false
 };
 
 (function () {
