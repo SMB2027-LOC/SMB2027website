@@ -414,6 +414,11 @@ th, td { text-align: left; padding: 0.7rem 1rem 0.7rem 0; border-bottom: 1px sol
 thead th { border-bottom: 2px solid var(--navy); font-weight: 600; color: var(--navy); }
 td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; padding-right: 0; padding-left: 1rem; }
 tbody th { font-weight: 500; }
+table.rates { max-width: 46rem; }
+table.rates thead tr:first-child th { border-bottom: 1px solid var(--line); }
+table.rates thead tr:first-child th[colspan] { text-align: center; padding-left: 1rem; }
+table.rates td:nth-child(4), table.rates thead tr:last-child th:nth-child(3) { border-left: 1px solid var(--line); }
+table.rates td:nth-child(3), table.rates thead tr:last-child th:nth-child(2) { padding-right: 1.25rem; }
 
 /* ---------- Definition rows ---------- */
 
