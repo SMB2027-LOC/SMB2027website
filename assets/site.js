@@ -11,6 +11,9 @@ var SMB_SETTINGS = {
   // Program contact shown in the footer and on the Organizers page.
   contactName: "Parisa Plant",
   contactEmail: "parisa.plant@sdsu.edu",
+  // Attendee contact for registration, housing and logistics (SDMeetings).
+  eventsName: "Bella Widmann, SDMeetings",
+  eventsEmail: "events@sdmeetings.com",
 
   // Set to false at launch to remove the grey "Preview site" strip.
   preview: false
@@ -68,6 +71,7 @@ var SMB_SETTINGS = {
       "<div><h2>Pages</h2><ul>" + navLinks() + "</ul></div>" +
       "<div><h2>Contact</h2>" +
       "<p>Program questions<br>" + SMB_SETTINGS.contactName + '<br><a href="mailto:' + SMB_SETTINGS.contactEmail + '">' + SMB_SETTINGS.contactEmail + "</a></p>" +
+      "<p>Registration, housing and logistics<br>" + SMB_SETTINGS.eventsName + '<br><a href="mailto:' + SMB_SETTINGS.eventsEmail + '">' + SMB_SETTINGS.eventsEmail + "</a></p>" +
       '<p><a href="https://www.smb.org/">Society for Mathematical Biology</a></p>' +
       "</div>" +
       "</div></footer>";
